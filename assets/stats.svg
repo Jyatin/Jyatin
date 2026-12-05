@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" height="160" font-family="monospace">
-<text x="16" y="34" font-size="32" fill="var(--fgColor-default, #ccc)" font-weight="bold">785</text>
+<text x="16" y="34" font-size="32" fill="var(--fgColor-default, #ccc)" font-weight="bold">786</text>
 <text x="16" y="54" font-size="12" fill="var(--fgColor-muted, #888)" font-weight="normal">contributions in the last year</text>
 <rect x="16.0" y="80" width="22.6" height="60" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
-<rect x="48.3" y="109" width="22.6" height="31" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
-<rect x="80.7" y="101" width="22.6" height="39" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
-<rect x="113.0" y="138" width="22.6" height="2" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
-<rect x="145.3" y="107" width="22.6" height="33" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
-<rect x="177.7" y="126" width="22.6" height="14" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
+<rect x="48.3" y="107" width="22.6" height="33" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
+<rect x="80.7" y="105" width="22.6" height="35" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
+<rect x="113.0" y="137" width="22.6" height="3" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
+<rect x="145.3" y="104" width="22.6" height="36" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
+<rect x="177.7" y="128" width="22.6" height="12" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
 <rect x="210.0" y="140" width="22.6" height="0" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
-<rect x="242.3" y="135" width="22.6" height="5" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
-<rect x="274.7" y="103" width="22.6" height="37" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
+<rect x="242.3" y="121" width="22.6" height="19" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
+<rect x="274.7" y="115" width="22.6" height="25" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
 <rect x="307.0" y="140" width="22.6" height="0" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
 <rect x="339.3" y="136" width="22.6" height="4" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
 <rect x="371.7" y="140" width="22.6" height="0" fill="var(--fgColor-accent, #58a6ff)" rx="1"/>
